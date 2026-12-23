@@ -1,0 +1,304 @@
+{
+  "name": "Lingisetty Sri Hari",
+  "location": "Hyderabad, Telangana, India",
+  "email": "srihari.lingisettyds9347@gmail.com",
+  "linkedin": "https://www.linkedin.com/in/srihari-datas-scientist/",
+  "github": "https://github.com/Lingisetty47764",
+  "roles": [
+    "Machine Learning Engineer",
+    "Data Scientist",
+    "Credit Risk Analyst",
+    "Data Analyst"
+  ],
+  "hero": {
+    "headline": "Turning data into intelligent decisions.",
+    "description": "Machine Learning Engineer and Data Scientist with 2+ years of experience across financial services, credit-risk modelling and machine learning. I build practical, explainable models and analytical solutions that turn complex data into better decisions."
+  },
+  "about": {
+    "title": "Machine Learning · Data Science · Credit Risk",
+    "paragraphs": [
+      "I am a Machine Learning Engineer / Data Scientist with 2+ years of experience across data science, machine learning and financial services. My work includes credit-risk scorecards, Probability of Default modelling, data preprocessing, feature engineering, imbalanced classification, model validation and monitoring.",
+      "I work with Python, MySQL, Pandas, NumPy and machine-learning frameworks including CatBoost, XGBoost, LightGBM, Scikit-learn, TensorFlow and PyTorch. I am particularly interested in interpretable credit-risk models, model stability, explainable AI and building practical analytical applications."
+    ]
+  },
+  "experience": [
+    {
+      "company": "IKF Finance Limited",
+      "role": "Data Analyst / Machine Learning",
+      "period": "June 2025 – August 2026",
+      "location": "Hyderabad, India",
+      "highlights": [
+        "Developed an application credit scorecard framework to assess customer creditworthiness and estimate Probability of Default (PD).",
+        "Applied WOE transformation, variable binning, Information Value analysis and VIF to select stable and predictive risk features.",
+        "Built Logistic Regression scorecard models and evaluated them using KS, Gini, ROC-AUC, predicted bad rate and volume acceptance.",
+        "Implemented PDO score scaling, Out-of-Time validation, PSI and CSI monitoring for model and population stability.",
+        "Developed Default vs Not Default classification models using CatBoost, XGBoost, LightGBM, TabNet and Balanced Random Forest.",
+        "Used SMOTE-Tomek and class-balancing methods to improve minority-class recall from 0.32 to 0.61; CatBoost achieved 72% accuracy and 0.65 macro F1 on the evaluated dataset.",
+        "Applied SHAP and Partial Dependence Plots to explain predictions and identify important credit-risk drivers."
+      ]
+    },
+    {
+      "company": "Trysol Global Services",
+      "role": "Junior Data Scientist",
+      "period": "July 2024 – May 2025",
+      "highlights": [
+        "Designed and maintained preprocessing pipelines to improve data quality and readiness for machine-learning workflows.",
+        "Performed data annotation, labelling and validation using LabelImg for supervised learning datasets.",
+        "Applied Named Entity Recognition to text and PDF documents to extract structured information from unstructured data.",
+        "Contributed to three machine-learning projects across data preparation, model development, evaluation and deployment."
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "title": "Programming & Databases",
+      "items": [
+        "Python",
+        "MySQL",
+        "Pandas",
+        "NumPy"
+      ]
+    },
+    {
+      "title": "Machine Learning",
+      "items": [
+        "Supervised Learning",
+        "Unsupervised Learning",
+        "Classification",
+        "Regression",
+        "Clustering",
+        "Feature Engineering",
+        "Feature Selection",
+        "Cross-Validation",
+        "Model Evaluation",
+        "Hyperparameter Tuning"
+      ]
+    },
+    {
+      "title": "ML Algorithms",
+      "items": [
+        "Logistic Regression",
+        "Linear Regression",
+        "Decision Tree",
+        "Random Forest",
+        "Balanced Random Forest",
+        "CatBoost",
+        "XGBoost",
+        "LightGBM",
+        "TabNet",
+        "Scikit-learn",
+        "Artificial Neural Networks"
+      ]
+    },
+    {
+      "title": "Credit Risk Modelling",
+      "items": [
+        "Credit Risk Analysis",
+        "Application Scorecard",
+        "Behavioural Scorecard",
+        "Probability of Default (PD)",
+        "WOE",
+        "Information Value (IV)",
+        "VIF",
+        "Credit Scoring",
+        "PDO"
+      ]
+    },
+    {
+      "title": "Credit Risk Metrics & Monitoring",
+      "items": [
+        "KS Statistic",
+        "Gini Coefficient",
+        "ROC-AUC",
+        "Predicted Bad Rate",
+        "OOT Validation",
+        "PSI",
+        "CSI",
+        "Risk-Rank Stability",
+        "Feature Importance Drift",
+        "Model Performance Monitoring",
+        "Drift Detection"
+      ]
+    },
+    {
+      "title": "Imbalanced Learning & Explainable AI",
+      "items": [
+        "SMOTE",
+        "SMOTE-Tomek",
+        "Class Weights",
+        "Ensemble Learning",
+        "Threshold Tuning",
+        "Optuna",
+        "SHAP",
+        "Partial Dependence Plots (PDP)",
+        "Feature Importance"
+      ]
+    },
+    {
+      "title": "Deep Learning & Computer Vision",
+      "items": [
+        "PyTorch",
+        "TensorFlow",
+        "YOLOv8",
+        "Image Segmentation",
+        "Object Detection",
+        "Neural Networks"
+      ]
+    },
+    {
+      "title": "Analytics, Tools & Cloud",
+      "items": [
+        "Power BI",
+        "Excel",
+        "Matplotlib",
+        "Seaborn",
+        "Streamlit",
+        "MLflow",
+        "Git",
+        "GitHub",
+        "Jupyter Notebook",
+        "VS Code",
+        "Azure Data Factory",
+        "PySpark (Basic)"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "title": "Application Scorecard Development & Model Monitoring",
+      "group": "IKF Finance Limited",
+      "type": "Credit Risk · Probability of Default",
+      "description": "An application credit scorecard framework to assess customer creditworthiness and estimate Probability of Default using historical customer, loan and repayment data.",
+      "details": [
+        "Prepared application-level credit-risk data through preprocessing, EDA, missing-value treatment, outlier analysis and feature selection.",
+        "Applied WOE, variable binning, IV and VIF analysis to improve predictor selection and model interpretability.",
+        "Developed Logistic Regression scorecards, applied PDO score scaling and evaluated discriminatory power using KS, Gini and ROC-AUC.",
+        "Implemented OOT validation and monitored PSI and CSI for population and feature stability."
+      ],
+      "stack": [
+        "Python",
+        "Pandas",
+        "NumPy",
+        "Logistic Regression",
+        "WOE / IV",
+        "VIF",
+        "KS / Gini",
+        "PDO",
+        "OOT",
+        "PSI / CSI"
+      ],
+      "visual": "scorecard"
+    },
+    {
+      "title": "Default vs Not Default Classification & Explainability",
+      "group": "IKF Finance Limited",
+      "type": "Machine Learning · Explainable AI",
+      "description": "A binary classification workflow to predict customer default risk using repayment behaviour and DPD information.",
+      "details": [
+        "Applied SMOTE-Tomek and class-balancing methods, improving minority-class recall from 0.32 to 0.61.",
+        "Compared CatBoost, XGBoost, LightGBM, TabNet and Balanced Random Forest with Optuna tuning and class-weight optimization.",
+        "Achieved 72% accuracy and 0.65 macro F1 with CatBoost on the evaluated dataset.",
+        "Used SHAP and PDP to interpret predictions and identify important credit-risk drivers."
+      ],
+      "stack": [
+        "Python",
+        "CatBoost",
+        "XGBoost",
+        "LightGBM",
+        "TabNet",
+        "SMOTE-Tomek",
+        "Optuna",
+        "SHAP",
+        "PDP"
+      ],
+      "visual": "classification",
+      "metrics": [
+        [
+          "0.32 → 0.61",
+          "Minority recall"
+        ],
+        [
+          "72%",
+          "Accuracy"
+        ],
+        [
+          "0.65",
+          "Macro F1"
+        ]
+      ]
+    },
+    {
+      "title": "Car Sales Prediction",
+      "group": "Machine Learning Projects",
+      "type": "Predictive Analytics · Regression",
+      "description": "Built and compared regression and machine-learning models using the Cars24 dataset to estimate car prices.",
+      "details": [
+        "Compared Linear Regression, KNN, SVM, Decision Tree, ensemble and ANN models.",
+        "Applied feature engineering, cross-validation and hyperparameter tuning."
+      ],
+      "stack": [
+        "Python",
+        "Scikit-learn",
+        "Regression",
+        "Cars24 Dataset"
+      ],
+      "visual": "cars",
+      "metric": "0.85",
+      "metricLabel": "R² score"
+    },
+    {
+      "title": "Shrimp Segmentation and Counting",
+      "group": "Machine Learning Projects",
+      "type": "Computer Vision · Deep Learning",
+      "description": "Developed a computer-vision pipeline for shrimp segmentation and counting using YOLOv8 and annotated datasets.",
+      "details": [
+        "Built a segmentation and counting workflow using YOLOv8 and PyTorch.",
+        "Deployed model inference through an interactive Streamlit application."
+      ],
+      "stack": [
+        "YOLOv8",
+        "PyTorch",
+        "Image Segmentation",
+        "Streamlit"
+      ],
+      "visual": "shrimp",
+      "metric": "92%",
+      "metricLabel": "mAP"
+    },
+    {
+      "title": "Market Intelligence and VAHAN Data Analytics",
+      "group": "Machine Learning Projects",
+      "type": "Market Intelligence · Business Analytics",
+      "description": "Extracted and consolidated FASTag, GST, IIP, petroleum and VAHAN data, including PDF ingestion and preprocessing.",
+      "details": [
+        "Cleaned and transformed datasets from multiple sources.",
+        "Developed interactive Power BI dashboards for business reporting and analysis."
+      ],
+      "stack": [
+        "Python",
+        "SQL",
+        "Pandas",
+        "Power BI",
+        "PDF Ingestion"
+      ],
+      "visual": "market"
+    }
+  ],
+  "phone": "+91 9347147764",
+  "education": [
+    {
+      "degree": "B.Tech in Data Science",
+      "institution": "Kakinada Institute of Engineering and Technology",
+      "period": "2020 – 2024"
+    }
+  ],
+  "certifications": [
+    "NASSCOM Certified Full-Stack Data Scientist",
+    "Kaggle Competitions – Top 5 Percentile"
+  ],
+  "languages": [
+    "Telugu (Native)",
+    "English (Advanced)",
+    "Hindi (Intermediate)"
+  ]
+}

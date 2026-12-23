@@ -1,0 +1,5 @@
+import React from 'react'
+import { motion } from 'framer-motion'
+import { Code2, BrainCircuit, ShieldCheck, BarChart3, Database, Sparkles } from 'lucide-react'
+const icons=[Code2,BrainCircuit,ShieldCheck,BarChart3,BrainCircuit,Sparkles,Code2,Database]
+export default function Skills({skills}) { return <section id="skills" className="section page-width"><div className="section-heading"><small>EXPERTISE & SKILLS</small><h2>My technical <em>arsenal.</em></h2><p>Tools, algorithms and methods used across machine learning, credit risk and analytics.</p></div><div className="skill-grid">{skills.map((group,i)=>{const Icon=icons[i%icons.length];return <motion.article className="skill-card" key={group.title} initial={{opacity:0,y:18}} whileInView={{opacity:1,y:0}} viewport={{once:true}} transition={{delay:(i%4)*.06}}><div className="skill-title"><Icon/><h3>{group.title}</h3></div><div className="tag-list">{group.items.map(item=><span key={item}>{item}</span>)}</div></motion.article>})}</div></section> }
